@@ -6,7 +6,6 @@
 I'm 18 years old and a **Computer Science student** at Tecnológico de Monterrey in Mexico, passionate about mobile application development and robotics. I enjoy combining creativity and technology while continuously improving my skills and building software that aims to transform the world, *one project at a time*.<br/>
 
 ### A few quick facts
-- 🤖 &nbsp; Mentor of FRC Team Tigres 6652.
 - 🤝 &nbsp; Always excited to collaborate with other developers.
 - 💬 &nbsp; Feel free to ask me anything — I’m always happy to help and learn together.
 - ✨ &nbsp; "If you can imagine it, you can program it."
