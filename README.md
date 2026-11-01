@@ -6,9 +6,10 @@
 I'm 18 years old and a **Computer Science student** at Tecnológico de Monterrey in Mexico, passionate about mobile application development and robotics. I enjoy combining creativity and technology while continuously improving my skills and building software that aims to transform the world, *one project at a time*.<br/>
 
 ### A few quick facts
+- 🤖 &nbsp; Member of RoBorregos.
+- 🚤 &nbsp; Member of the USV Project at VANTTEC.
 - 🤝 &nbsp; Always excited to collaborate with other developers.
 - 💬 &nbsp; Feel free to ask me anything — I’m always happy to help and learn together.
-- ✨ &nbsp; "If you can imagine it, you can program it."
 
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="22"><b> My Skills</b>
 
@@ -26,17 +27,17 @@ I'm 18 years old and a **Computer Science student** at Tecnológico de Monterrey
   <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white">
   <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white">
   <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
   <img src="https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white">
-  <img src="https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi">
-  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white">
+  <img src="https://img.shields.io/badge/-Raspberry-C51A4A?style=for-the-badge&logo=Raspberry-Pi">
+  <img src="https://img.shields.io/badge/OpenCV-0078D7?style=for-the-badge&logo=opencv&logoColor=white">
 </span>
 
-
-
 ## More about me
-
+<a href="https://www.linkedin.com/in/roberto-carlo-ponce" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
 <a href="https://www.instagram.com/robberto_carlo/?hl=es">
   <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram"></a>
-
 <a href="https://github.com/robberto-carlo">
   <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="Github"></a>
