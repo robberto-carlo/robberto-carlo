@@ -10,7 +10,6 @@ I'm 18 years old and a **Computer Science student** at Tecnológico de Monterrey
 - 🛠️ &nbsp; I enjoy bringing ideas to life through technology.
 - 🤝 &nbsp; Always excited to collaborate with other developers.
 - 💬 &nbsp; Feel free to ask me anything — I’m always happy to help and learn together.
-<br clear="right"/>
 
 ## Teams & Projects
 
